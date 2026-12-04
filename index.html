@@ -3,92 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TrinaCode &bull; Indie Lab</title>
+  <title>TrinaCode</title>
   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: #ffffff;
-      color: #1a1a1a;
-      text-align: center;
-      padding: 60px 20px;
-      margin: 0;
+      color: #111827;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
-    .container {
-      max-width: 600px;
+    .wrapper {
+      max-width: 680px;
       margin: 0 auto;
-      background: #f9f9f9;
-      border: 1px solid #eaeaea;
-      padding: 50px 40px;
-      border-radius: 8px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      padding: 80px 24px 60px;
+      text-align: center;
     }
-    img {
-      max-width: 140px;
+    .logo {
+      max-width: 120px;
       height: auto;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
     h1 {
-      color: #111111;
-      margin-bottom: 5px;
-      font-size: 2.2em;
-      letter-spacing: -0.5px;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #111827;
+      margin-bottom: 12px;
     }
     .tagline {
-      font-size: 1.1em;
-      font-style: italic;
-      color: #2b6cb0;
-      margin-top: 0;
-      margin-bottom: 25px;
+      font-size: 1.125rem;
+      color: #4b5563;
+      max-width: 480px;
+      margin: 0 auto 48px;
+      font-weight: 400;
     }
-    p {
-      color: #555555;
-      line-height: 1.7;
-      font-size: 1em;
-    }
-    .projects-box {
-      border-top: 1px solid #eaeaea;
-      border-bottom: 1px solid #eaeaea;
-      padding: 25px 0;
-      margin: 30px 0;
-    }
-    .btn {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 12px 24px;
-      background-color: #111111;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
+    .section-label {
+      font-size: 0.75rem;
       font-weight: 600;
-      font-size: 0.9em;
-      transition: background-color 0.2s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9ca3af;
+      margin-bottom: 16px;
     }
-    .btn:hover {
-      background-color: #333333;
+    .project-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 22px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      background-color: #fafafa;
+      text-align: left;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .project-item:hover {
+      border-color: #d1d5db;
+      background-color: #f3f4f6;
+    }
+    .project-name {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #111827;
+    }
+    .project-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #111827;
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      background-color: #ffffff;
+      transition: all 0.2s ease;
+    }
+    .project-link:hover {
+      background-color: #111827;
+      color: #ffffff;
+      border-color: #111827;
     }
     footer {
-      margin-top: 30px;
-      font-size: 0.85em;
-      color: #888888;
+      margin-top: 72px;
+      font-size: 0.8125rem;
+      color: #9ca3af;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <img src="Logo TrinaCode Bianco.png" alt="TrinaCode Logo">
+  <div class="wrapper">
+    <img src="Logo TrinaCode Bianco.png" alt="TrinaCode" class="logo">
     <h1>TrinaCode</h1>
-    <p class="tagline">Independent laboratory: shaping small digital experiences between wit and lightness.</p>
-    
-    <p>Handcrafted code, out-of-the-box ideas, and digital projects designed to leave a mark, step by step.</p>
-    
-    <div class="projects-box">
-      <p style="margin: 0 0 8px 0; color: #111111; font-size: 0.95em;"><strong>Projects &amp; Apps Archive</strong></p>
-      <p style="margin: 0 0 12px 0; font-size: 0.95em; color: #666;">BrickTris Block</p>
-      <a href="privacy.html" class="btn">Privacy Policy</a>
+    <p class="tagline">Independent digital lab. Driven by curiosity, we turn ideas into code.</p>
+
+    <div class="section-label">Projects</div>
+    <div class="project-item">
+      <span class="project-name">BrickTris Block</span>
+      <a href="privacy.html" class="project-link">Privacy Policy</a>
     </div>
 
     <footer>
-      &copy; 2026 TRINACODE &bull; ALL RIGHTS RESERVED
+      &copy; 2026 TrinaCode
     </footer>
   </div>
 </body>
