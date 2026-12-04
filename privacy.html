@@ -1,114 +1,195 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en-US">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - BrickTris Block</title>
+  <title>Privacy Policy &mdash; TrinaCode</title>
   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #f4f6f8;
-      color: #2c3e50;
+      background-color: #ffffff;
+      color: #111827;
       line-height: 1.7;
-      margin: 0;
-      padding: 20px;
+      -webkit-font-smoothing: antialiased;
     }
-    .container {
-      max-width: 800px;
-      margin: 30px auto;
-      background: #ffffff;
-      padding: 40px;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    .wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
     }
-    .logo-container {
+    .header {
       text-align: center;
-      margin-bottom: 25px;
+      margin-bottom: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e5e7eb;
     }
-    .logo-container img {
-      max-width: 150px;
+    .logo {
+      max-width: 100px;
       height: auto;
+      margin-bottom: 20px;
+    }
+    .nav-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #374151;
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      background-color: #fafafa;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover {
+      background-color: #111827;
+      color: #ffffff;
+      border-color: #111827;
+    }
+    .lang-block {
+      margin-bottom: 56px;
     }
     h1 {
-      color: #1a252f;
-      border-bottom: 2px solid #eaecef;
-      padding-bottom: 10px;
-      margin-top: 0;
-      text-align: center;
-      font-size: 1.8em;
-    }
-    h2 {
-      color: #1a252f;
-      margin-top: 28px;
-      font-size: 1.25em;
-    }
-    p, li {
-      font-size: 1em;
-      color: #4a5568;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #111827;
+      margin-bottom: 6px;
     }
     .meta {
-      font-size: 0.9em;
-      color: #718096;
-      margin-bottom: 25px;
-      text-align: center;
+      font-size: 0.875rem;
+      color: #6b7280;
+      margin-bottom: 28px;
     }
-    a {
-      color: #2b6cb0;
-      text-decoration: none;
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #111827;
+      margin-top: 28px;
+      margin-bottom: 8px;
     }
-    a:hover {
+    p, li {
+      font-size: 0.95rem;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+    a.text-link {
+      color: #111827;
       text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    hr.divider {
+      border: 0;
+      border-top: 1px solid #e5e7eb;
+      margin: 56px 0;
     }
     footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid #eaecef;
-      font-size: 0.85em;
-      color: #718096;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.8125rem;
+      color: #9ca3af;
       text-align: center;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    
-    <!-- Logo dello Studio -->
-    <div class="logo-container">
-      <img src="Logo TrinaCode Bianco.png" alt="TrinaCode Logo">
+  <div class="wrapper">
+    <div class="header">
+      <a href="index.html">
+        <img src="Logo TrinaCode Bianco.png" alt="TrinaCode" class="logo">
+      </a>
+      <div class="nav-bar">
+        <a href="index.html" class="nav-pill">&larr; Home</a>
+        <a href="#en" class="nav-pill">English (US)</a>
+        <a href="#it" class="nav-pill">Italiano</a>
+      </div>
     </div>
 
-    <h1>Informativa sulla Privacy (Privacy Policy)</h1>
-    <p class="meta"><strong>Applicazione:</strong> BrickTris Block | <strong>Ultimo aggiornamento:</strong> Dicembre 2026</p>
+    <!-- ENGLISH (US) -->
+    <section id="en" class="lang-block">
+      <h1>Privacy Policy</h1>
+      <p class="meta">BrickTris Block &bull; Last updated: December 2026</p>
 
-    <p>La presente Informativa sulla Privacy descrive come <strong>TrinaCode</strong> (sviluppatore indipendente con sede ad Adrano, Catania, Italia) gestisce le informazioni degli utenti durante l'utilizzo dell'applicazione mobile <strong>BrickTris Block</strong>, in conformità con il Regolamento Generale sulla Protezione dei Dati (GDPR - Regolamento UE 2016/679).</p>
+      <p>This Privacy Policy describes how <strong>TrinaCode</strong> (independent developer based in Adrano, Catania, Italy) handles user information in the mobile application <strong>BrickTris Block</strong>, in compliance with the General Data Protection Regulation (GDPR - EU Regulation 2016/679).</p>
 
-    <h2>1. Dati raccolti e salvataggio dei punteggi</h2>
-    <p>Lo sviluppatore non raccoglie, non archivia né vende direttamente dati personali identificabili (come nome reale, indirizzo email o numero di telefono) sui propri server.</p>
-    <ul>
-      <li><strong>Dati in locale:</strong> I progressi di gioco, le impostazioni e i punteggi locali vengono salvati esclusivamente nella memoria del dispositivo dell'utente.</li>
-      <li><strong>Classifiche online e servizi di gioco:</strong> Qualora l'applicazione utilizzi funzionalità social o classifiche globali (ad esempio tramite <em>Google Play Games Services</em>), il punteggio e il nickname pubblico associato al profilo giocatore dell'utente verranno elaborati dai server di Google per consentire il confronto con altri giocatori.</li>
-    </ul>
+      <h2>1. Data Collection and Score Saving</h2>
+      <p>The developer does not directly collect, store, or sell personally identifiable information (such as real name, email address, or phone number) on its servers.</p>
+      <ul>
+        <li><strong>Local Data:</strong> Game progress, settings, and local high scores are stored exclusively on the user's device.</li>
+        <li><strong>Online Leaderboards and Gaming Services:</strong> If the application uses social features or global leaderboards (e.g., via <em>Google Play Games Services</em>), scores and the public nickname associated with the user's gamer profile are processed by Google servers.</li>
+      </ul>
 
-    <h2>2. Servizi di terze parti</h2>
-    <p>L'applicazione utilizza servizi forniti da terze parti che potrebbero raccogliere informazioni tecniche anonime (come identificativi del dispositivo, indirizzo IP, log di errore e statistiche sulle prestazioni) al fine di garantire il corretto funzionamento e la sicurezza dell'app. Di seguito i link alle rispettive informative sulla privacy:</p>
-    <ul>
-      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services &amp; Google Play Games</a></li>
-    </ul>
+      <h2>2. Third-Party Services</h2>
+      <p>The application relies on third-party services that may collect anonymous technical data (such as device identifiers, IP addresses, crash logs, and performance metrics) to ensure proper operation and security:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="text-link">Google Play Services &amp; Google Play Games</a></li>
+      </ul>
 
-    <h2>3. Privacy dei minori</h2>
-    <p>L'applicazione non è progettata per raccogliere consapevolmente dati personali da minori di 13 anni (o età equivalente prevista dalla normativa locale). Se un genitore o tutore ritiene che un minore abbia fornito dati personali tramite i servizi collegati, può contattarci per richiedere la rimozione delle informazioni.</p>
+      <h2>3. Children's Privacy</h2>
+      <p>The application does not knowingly collect personal data from children under 13 (or the equivalent age required by local law). If a parent or guardian believes a minor has provided personal data through connected services, they may contact us to request removal.</p>
 
-    <h2>4. Diritti dell'utente (GDPR)</h2>
-    <p>In conformità con la normativa europea, l'utente ha il diritto di accedere, rettificare o richiedere la cancellazione dei propri dati trattati tramite i servizi collegati, oltre a poter revocare in qualsiasi momento le autorizzazioni concesse al gioco direttamente dalle impostazioni del proprio dispositivo Android o del proprio account Google Play.</p>
+      <h2>4. User Rights (GDPR)</h2>
+      <p>Under European law, users have the right to access, rectify, or request deletion of data processed via connected services, and may revoke permissions granted to the app at any time via their Android device or Google Play account settings.</p>
 
-    <h2>5. Modifiche a questa informativa</h2>
-    <p>La presente Privacy Policy potrebbe essere aggiornata periodicamente in caso di introduzione di nuove funzionalità (come pubblicità o acquisti in-app). Eventuali modifiche saranno pubblicate su questa pagina con la relativa data di aggiornamento.</p>
+      <h2>5. Changes to This Policy</h2>
+      <p>This Privacy Policy may be updated periodically if new features (such as ads or in-app purchases) are introduced. Updates will be posted on this page.</p>
 
-    <h2>6. Contatti</h2>
-    <p>Per qualsiasi domanda, chiarimento o richiesta relativa alla privacy, è possibile contattare lo sviluppatore all'indirizzo email: <strong>TrinaCode.info@gmail.com</strong>.</p>
+      <h2>6. Contact</h2>
+      <p>For any privacy-related questions or requests, contact: <strong>TrinaCode.info@gmail.com</strong></p>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ITALIANO -->
+    <section id="it" class="lang-block">
+      <h1>Informativa sulla Privacy</h1>
+      <p class="meta">BrickTris Block &bull; Ultimo aggiornamento: Dicembre 2026</p>
+
+      <p>La presente Informativa sulla Privacy descrive come <strong>TrinaCode</strong> (sviluppatore indipendente con sede ad Adrano, Catania, Italia) gestisce le informazioni degli utenti nell'applicazione mobile <strong>BrickTris Block</strong>, in conformità con il Regolamento Generale sulla Protezione dei Dati (GDPR - Regolamento UE 2016/679).</p>
+
+      <h2>1. Dati raccolti e salvataggio dei punteggi</h2>
+      <p>Lo sviluppatore non raccoglie, non archivia né vende direttamente dati personali identificabili (come nome reale, indirizzo email o numero di telefono) sui propri server.</p>
+      <ul>
+        <li><strong>Dati in locale:</strong> I progressi di gioco, le impostazioni e i punteggi locali vengono salvati esclusivamente nella memoria del dispositivo dell'utente.</li>
+        <li><strong>Classifiche online e servizi di gioco:</strong> Qualora l'applicazione utilizzi funzionalità social o classifiche globali (ad esempio tramite <em>Google Play Games Services</em>), il punteggio e il nickname pubblico associato al profilo giocatore vengono elaborati dai server di Google.</li>
+      </ul>
+
+      <h2>2. Servizi di terze parti</h2>
+      <p>L'applicazione utilizza servizi forniti da terze parti che potrebbero raccogliere informazioni tecniche anonime (come identificativi del dispositivo, indirizzo IP, log di errore e statistiche sulle prestazioni) per garantire il corretto funzionamento e la sicurezza dell'app:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="text-link">Google Play Services &amp; Google Play Games</a></li>
+      </ul>
+
+      <h2>3. Privacy dei minori</h2>
+      <p>L'applicazione non raccoglie consapevolmente dati personali da minori di 13 anni (o età equivalente prevista dalla normativa locale). Se un genitore o tutore ritiene che un minore abbia fornito dati personali tramite i servizi collegati, può contattarci per richiederne la rimozione.</p>
+
+      <h2>4. Diritti dell'utente (GDPR)</h2>
+      <p>In conformità con la normativa europea, l'utente ha il diritto di accedere, rettificare o richiedere la cancellazione dei propri dati trattati tramite i servizi collegati, e può revocare in qualsiasi momento le autorizzazioni concesse all'app dalle impostazioni del dispositivo Android o dell'account Google Play.</p>
+
+      <h2>5. Modifiche a questa informativa</h2>
+      <p>La presente Privacy Policy potrebbe essere aggiornata periodicamente in caso di nuove funzionalità (come pubblicità o acquisti in-app). Eventuali modifiche saranno pubblicate su questa pagina.</p>
+
+      <h2>6. Contatti</h2>
+      <p>Per qualsiasi domanda o richiesta relativa alla privacy, contattare: <strong>TrinaCode.info@gmail.com</strong></p>
+    </section>
 
     <footer>
-      &copy; 2026 TrinaCode - Tutti i diritti riservati.
+      &copy; 2026 TrinaCode
     </footer>
   </div>
 </body>
